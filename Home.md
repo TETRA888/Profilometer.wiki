@@ -66,3 +66,9 @@
 
 # Altium Digital Schematic:
 ![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
+
+# Version 1.0
+> The issues with the first iteration is that the frame is currently unstable. Especially torsionally, the frame wobbles. Now the new solution that we are going to use will involve a 2040 piece.
+![IMG_4733](https://github.com/user-attachments/assets/e73b11dd-caca-4685-8692-08bce5e9db51)
+
+ 
