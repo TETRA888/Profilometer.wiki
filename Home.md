@@ -1,15 +1,21 @@
 # Set Project Criteria:
 
-> - Application: To move Lidar/Laser system gantry on X/Y planes to scan and map out a test track that is 8m along the Y axis and 1m along the X axis
-> - Precision: Submillimeter
-> - Accuracy: Submillimeter
-> - repeatibility: Submillimeter tolerence
+> - Application: To move Lidar/Laser system gantry on X/Y planes to scan and map out a test track that is 8 meters along the Y axis and 1 meter along the X axis.
+> - Precision: Submillimeter.
+> - Accuracy: Submillimeter.
+> - Repeatability: Submillimeter tolerance.
 
-# parts list:
- - [Profilometer parts list](https://docs.google.com/document/d/1qKMDZtSdquMjX08xfJKCa0uS36UHgNZ3eyHph81zQOM/edit)
+# Parts list:
+ - [Profilometer Parts List](https://docs.google.com/document/d/1qKMDZtSdquMjX08xfJKCa0uS36UHgNZ3eyHph81zQOM/edit)
 
 # Design Process:
-> The initial design stage of the profilometer was quite difficult, I came up with multiple hand sketches and some digital sketches, However after consulting with two engineers and a specialzed machinist, I realized that the design was not viable. The primary reason being that I did not take into account some of the constraints on the testing tracks:
+> The initial design stage of the profilometer was quite difficult, I came up with multiple hand sketches and some digital sketches, However after consulting with two engineers and a specialized machinist, I realized that the design was not viable. The primary reason being that I did not take into account some of the constraints on the testing tracks:
+
+# Analog Schematic:
+![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
+
+# Altium Digital Schematic:
+![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
 
 # CAD Model: 
 ![iteration1](https://github.com/user-attachments/assets/f052f945-3999-4fc9-a9d5-12351cb64fc9)
@@ -39,6 +45,11 @@
 # Comparison Presentation:
  - [Presentation](https://docs.google.com/presentation/d/10kkHseNw1-S0B__xYLlKZlNxxfz0D-oyvzmkv-xncok/edit#slide=id.p)
 
+# Version 1.0
+> The issues with the first iteration is that the frame is currently unstable. Especially torsionally, the frame wobbles. Now the new solution that we are going to use will involve a 2040 piece.
+![IMG_4733](https://github.com/user-attachments/assets/e73b11dd-caca-4685-8692-08bce5e9db51)
+
+
 # Thrid iteration that will be built:
 
 # <div align = "Center"> Showcase View:
@@ -60,15 +71,5 @@
 </div>
 
 ![image](https://github.com/user-attachments/assets/23000946-5d9c-4619-a9c5-029e85737245)
-
-# Analog Schematic:
-![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
-
-# Altium Digital Schematic:
-![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
-
-# Version 1.0
-> The issues with the first iteration is that the frame is currently unstable. Especially torsionally, the frame wobbles. Now the new solution that we are going to use will involve a 2040 piece.
-![IMG_4733](https://github.com/user-attachments/assets/e73b11dd-caca-4685-8692-08bce5e9db51)
 
  
