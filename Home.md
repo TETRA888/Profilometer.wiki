@@ -11,20 +11,22 @@
 # Design Process:
 > The initial design stage of the profilometer was quite difficult, I came up with multiple hand sketches and some digital sketches, However after consulting with two engineers and a specialized machinist, I realized that the design was not viable. The primary reason being that I did not take into account some of the constraints on the testing tracks:
 
-# Analog Schematic:
-![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
+# Schematics 
+> # Analog Schematic:
+> ![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
 
-# Altium Digital Schematic:
-![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
+> # Altium Digital Schematic:
+> ![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
 
-# CAD Model: 
-![iteration1](https://github.com/user-attachments/assets/f052f945-3999-4fc9-a9d5-12351cb64fc9)
-### <div align = "Center"> Figure 1. (Iteration one using a belt drive system)
-</div>
+# Design Renders
+> # CAD Model: 
+> ![iteration1](https://github.com/user-attachments/assets/f052f945-3999-4fc9-a9d5-12351cb64fc9)
+> ### <div align = "Center"> Figure 1. (Iteration one using a belt drive system)
+> </div>
 
-![iteration2](https://github.com/user-attachments/assets/1ea65515-f442-475e-b819-0cec1dc71f58)
-### <div align = "Center"> Figure 2. (Iteration one using a belt drive system)
-</div>
+> ![iteration2](https://github.com/user-attachments/assets/1ea65515-f442-475e-b819-0cec1dc71f58)
+> ### <div align = "Center"> Figure 2. (Iteration one using a belt drive system)
+> </div>
 
 ###
 > After some further discussion with the machnist (Andy) and Geotechnical Engineer (Stephan) we have decided that it would be a good decision to contact the company that builds premade linear guide solutions, but to also try to design our own solution.
@@ -52,24 +54,24 @@
 
 # Thrid iteration that will be built:
 
-# <div align = "Center"> Showcase View:
-</div>
+> # <div align = "Center"> Showcase View:
+> </div>
 
-![image](https://github.com/user-attachments/assets/1df8b744-70b0-4bfa-a11d-afa3a9b27c9c)
+> ![image](https://github.com/user-attachments/assets/1df8b744-70b0-4bfa-a11d-afa3a9b27c9c)
 
-# <div align = "Center"> Front View:
-</div>
+> # <div align = "Center"> Front View:
+> </div>
 
-![image](https://github.com/user-attachments/assets/5f6d2b1e-0f1b-41bf-957f-b31f8383f3e4)
+> ![image](https://github.com/user-attachments/assets/5f6d2b1e-0f1b-41bf-957f-b31f8383f3e4)
 
-# <div align = "Center"> Side View:
-</div>
+> # <div align = "Center"> Side View:
+> </div>
 
-![image](https://github.com/user-attachments/assets/03d96492-b6ec-4f09-b3ee-706e03d6eb1c)
+> ![image](https://github.com/user-attachments/assets/03d96492-b6ec-4f09-b3ee-706e03d6eb1c)
 
-# <div align = "Center" > Top Down View
-</div>
+> # <div align = "Center" > Top Down View
+> </div>
 
-![image](https://github.com/user-attachments/assets/23000946-5d9c-4619-a9c5-029e85737245)
+> ![image](https://github.com/user-attachments/assets/23000946-5d9c-4619-a9c5-029e85737245)
 
  
