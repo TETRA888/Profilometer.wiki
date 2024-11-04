@@ -19,7 +19,7 @@
 > ![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
 
 # Design Renders
-> # CAD Model: 
+> ## CAD Model: 
 > ![iteration1](https://github.com/user-attachments/assets/f052f945-3999-4fc9-a9d5-12351cb64fc9)
 > ### <div align = "Center"> Figure 1. (Iteration one using a belt drive system)
 > </div>
