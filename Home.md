@@ -11,14 +11,14 @@
 # Design Process:
 > The initial design stage of the profilometer was quite difficult, I came up with multiple hand sketches and some digital sketches, However after consulting with two engineers and a specialized machinist, I realized that the design was not viable. The primary reason being that I did not take into account some of the constraints on the testing tracks:
 
-# Schematics 
+# Schematics: 
 > ## Analog Schematic:
 > ![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
 
 > ## Altium Digital Schematic:
 > ![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
 
-# Design Renders
+# Design Renders:
 > ## CAD Model: 
 > ![iteration1](https://github.com/user-attachments/assets/f052f945-3999-4fc9-a9d5-12351cb64fc9)
 > ### <div align = "Center"> Figure 1. (Iteration one using a belt drive system)
@@ -31,7 +31,7 @@
 ###
 > After some further discussion with the machnist (Andy) and Geotechnical Engineer (Stephan) we have decided that it would be a good decision to contact the company that builds premade linear guide solutions, but to also try to design our own solution.
 
-# Comparison
+# Comparison:
 
 > ## Custom V. Ready Gantry:
 
@@ -49,7 +49,7 @@
 > ## Comparison Presentation:
 >  - [Presentation](https://docs.google.com/presentation/d/10kkHseNw1-S0B__xYLlKZlNxxfz0D-oyvzmkv-xncok/edit#slide=id.p)
 
-# Version 1.0
+# Version 1.0:
 > The issues with the first iteration is that the frame is currently unstable. Especially torsionally, the frame wobbles. Now the new solution that we are going to use will involve a 2040 piece.
 ![IMG_4733](https://github.com/user-attachments/assets/e73b11dd-caca-4685-8692-08bce5e9db51)
 
