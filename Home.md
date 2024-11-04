@@ -31,21 +31,23 @@
 ###
 > After some further discussion with the machnist (Andy) and Geotechnical Engineer (Stephan) we have decided that it would be a good decision to contact the company that builds premade linear guide solutions, but to also try to design our own solution.
 
-# Custom V. Ready Gantry:
+# Comparison
 
-> # 1. Custom Solution (2500mm stroke distance):
+> ## Custom V. Ready Gantry:
+
+> ### 1. Custom Solution (2500mm stroke distance):
 > - HGH15 Linear rail: 42
 > - Nema 23 motor: 8
 > - 40mm single T-slot extrusion: 11
 > - motor and idler pulleys: 0
 > - labor cost excluding Andy's help for custom machined parts: 20
 > - Total: $1,331
-> # 2. Ready Solution (2500mm stroke distance):
+> ### 2. Ready Solution (2500mm stroke distance):
 > - [LC40B](https://www.zaber.com/products/linear-stages/LC40B-KM01/specs?part=LC40B2550-KM01)
 > - Total: $3,193
 
-# Comparison Presentation:
- - [Presentation](https://docs.google.com/presentation/d/10kkHseNw1-S0B__xYLlKZlNxxfz0D-oyvzmkv-xncok/edit#slide=id.p)
+> ## Comparison Presentation:
+>  - [Presentation](https://docs.google.com/presentation/d/10kkHseNw1-S0B__xYLlKZlNxxfz0D-oyvzmkv-xncok/edit#slide=id.p)
 
 # Version 1.0
 > The issues with the first iteration is that the frame is currently unstable. Especially torsionally, the frame wobbles. Now the new solution that we are going to use will involve a 2040 piece.
