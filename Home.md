@@ -12,10 +12,10 @@
 > The initial design stage of the profilometer was quite difficult, I came up with multiple hand sketches and some digital sketches, However after consulting with two engineers and a specialized machinist, I realized that the design was not viable. The primary reason being that I did not take into account some of the constraints on the testing tracks:
 
 # Schematics 
-> # Analog Schematic:
+> ## Analog Schematic:
 > ![image](https://github.com/user-attachments/assets/9a568066-24c2-4e27-9342-9dd45ef6251c)
 
-> # Altium Digital Schematic:
+> ## Altium Digital Schematic:
 > ![image](https://github.com/user-attachments/assets/e03756ac-cc0a-44d8-81d0-12ec9ca38810)
 
 # Design Renders
